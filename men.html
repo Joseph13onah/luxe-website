@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUXE — Men's Collection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="practice.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav container">
+            <div class="brand center">
+                <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                    <span class="sr-only">Open menu</span>
+                    ☰
+                </button>
+                <div class="logo">LUXE</div>
+                <div class="site-slogan">Crafted. Curated. Coveted.</div>
+            </div>
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+                <a href="practice.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html" aria-current="page">Men</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                    <span class="sr-only">Toggle dark / light mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero mens-hero">
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=1920&q=80" 
+                     alt="Stylish man in luxury clothing">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <h1 class="hero-headline reveal">Men's Collection</h1>
+                <p class="hero-lead reveal">Modern sophistication meets timeless style in our curated selection of menswear.</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery container">
+            <h2 class="section-title reveal">Featured Pieces</h2>
+            <div class="grid" role="list">
+                <figure class="card featured reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1480264104733-84fb0b925be3?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1480264104733-84fb0b925be3?w=2400&h=3200&q=80" 
+                         alt="Man in tailored suit"/>
+                    <figcaption>
+                        <div class="card-title">Classic Tailoring</div>
+                        <div class="card-subtitle">Signature Suits</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=2400&h=3200&q=80" 
+                         alt="Man in business casual outfit"/>
+                    <figcaption>
+                        <div class="card-title">Business Casual</div>
+                        <div class="card-subtitle">Office Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=2400&h=3200&q=80" 
+                         alt="Man in casual smart outfit"/>
+                    <figcaption>
+                        <div class="card-title">Smart Casual</div>
+                        <div class="card-subtitle">Weekend Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1512353087810-25dfcd100962?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1512353087810-25dfcd100962?w=2400&h=3200&q=80" 
+                         alt="Man in winter coat"/>
+                    <figcaption>
+                        <div class="card-title">Winter Style</div>
+                        <div class="card-subtitle">Outerwear Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=2400&h=3200&q=80" 
+                         alt="Man in evening wear"/>
+                    <figcaption>
+                        <div class="card-title">Evening Attire</div>
+                        <div class="card-subtitle">Formal Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1619603364904-c0498317e145?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1619603364904-c0498317e145?w=2400&h=3200&q=80" 
+                         alt="Man in luxury casual wear"/>
+                    <figcaption>
+                        <div class="card-title">Luxury Casual</div>
+                        <div class="card-subtitle">Essential Collection</div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="categories reveal">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="category-grid">
+                    <a href="#suits" class="category-card">
+                        <img src="https://images.pexels.com/photos/1342609/pexels-photo-1342609.jpeg" alt="Men's Suits" loading="lazy">
+                        <div class="category-overlay">
+                            <h3>Suits</h3>
+                            <p>Classic & Modern Fits</p>
+                        </div>
+                    </a>
+                    <a href="#casual" class="category-card">
+                        <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg" alt="Casual Wear" loading="lazy">
+                        <div class="category-overlay">
+                            <h3>Casual</h3>
+                            <p>Everyday Essentials</p>
+                        </div>
+                    </a>
+                    <a href="#accessories" class="category-card">
+                        <img src="https://images.pexels.com/photos/2235071/pexels-photo-2235071.jpeg" alt="Accessories" loading="lazy">
+                        <div class="category-overlay">
+                            <h3>Accessories</h3>
+                            <p>Complete Your Look</p>
+                        </div>
+                    </a>
+                    <a href="#shoes" class="category-card">
+                        <img src="https://images.pexels.com/photos/1240892/pexels-photo-1240892.jpeg" alt="Footwear" loading="lazy">
+                        <div class="category-overlay">
+                            <h3>Footwear</h3>
+                            <p>Steps in Style</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-collection reveal">
+            <div class="container">
+                <h2 class="section-title">New Arrivals</h2>
+                <div class="collection-grid">
+                    <article class="collection-card">
+                        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg" alt="Premium Denim" loading="lazy">
+                        <div class="card-info">
+                            <h3>Premium Denim</h3>
+                            <p>Crafted for comfort and style</p>
+                        </div>
+                    </article>
+                    <article class="collection-card">
+                        <img src="https://images.pexels.com/photos/1187954/pexels-photo-1187954.jpeg" alt="Urban Casual" loading="lazy">
+                        <div class="card-info">
+                            <h3>Urban Casual</h3>
+                            <p>Modern streetwear essentials</p>
+                        </div>
+                    </article>
+                    <article class="collection-card">
+                        <img src="https://images.pexels.com/photos/1192601/pexels-photo-1192601.jpeg" alt="Business Collection" loading="lazy">
+                        <div class="card-info">
+                            <h3>Business Collection</h3>
+                            <p>Professional attire for success</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="style-tips reveal">
+            <div class="container">
+                <h2 class="section-title">Style Guide</h2>
+                <div class="tips-grid">
+                    <article class="tip-card">
+                        <img src="https://images.pexels.com/photos/1049317/pexels-photo-1049317.jpeg" alt="Suit Styling Tips" loading="lazy">
+                        <div class="tip-content">
+                            <h3>Perfect Suit Fit</h3>
+                            <p>Master the art of tailoring with our comprehensive guide to suit fits and measurements.</p>
+                        </div>
+                    </article>
+                    <article class="tip-card">
+                        <img src="https://images.pexels.com/photos/1342609/pexels-photo-1342609.jpeg" alt="Color Coordination" loading="lazy">
+                        <div class="tip-content">
+                            <h3>Color Coordination</h3>
+                            <p>Learn the basics of color matching and create perfectly balanced outfits.</p>
+                        </div>
+                    </article>
+                    <article class="tip-card">
+                        <img src="https://images.pexels.com/photos/1096849/pexels-photo-1096849.jpeg" alt="Accessorizing Tips" loading="lazy">
+                        <div class="tip-content">
+                            <h3>Accessorizing 101</h3>
+                            <p>Elevate your look with our guide to watches, belts, and other essential accessories.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox markup (hidden by default) -->
+        <div id="lightbox" class="lightbox" aria-hidden="true">
+            <button class="lightbox-close" aria-label="Close (Esc)">✕</button>
+            <div class="lightbox-inner">
+                <img src="" alt="Open image"/>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer container reveal">
+        <p>Made with an eye for style — Find your fit.</p>
+    </footer>
+
+    <script src="practice.js"></script>
+</body>
+</html>

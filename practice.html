@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUXE — Premium Fashion & Style</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;500;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="practice.css">
+    <link rel="stylesheet" href="premium-styles.css">
+</head>
+<body>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <nav class="sidebar-nav">
+                <div class="sidebar-section">
+                    <h3>Collections</h3>
+                    <ul>
+                        <li><a href="#main-lookbook">Seasonal Collection</a></li>
+                        <li><a href="#special-lookbook">Special Edition</a></li>
+                        <li><a href="#gallery">Featured Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#autumn">Autumn Styles</a></li>
+                        <li><a href="#winter">Winter Elegance</a></li>
+                        <li><a href="#spring">Spring Collection</a></li>
+                        <li><a href="#summer">Summer Edition</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="women.html">Women's Collection</a></li>
+                        <li><a href="men.html">Men's Collection</a></li>
+                        <li><a href="your-style.html" class="highlight-link">Find Your Style ✨</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle navigation sidebar">☰</button>
+    </aside>
+
+    <header class="site-header">
+        <div class="nav container">
+            <div class="brand center">
+                <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                    <span class="sr-only">Open menu</span>
+                    ☰
+                </button>
+                <div class="logo">LUXE</div>
+                <div class="site-slogan">Crafted. Curated. Coveted.</div>
+            </div>
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+                <a href="practice.html" aria-current="page">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="your-style.html">Your Style</a>
+                <a href="lookbook.html">Lookbook</a>
+                <a href="blog.html">Blog</a>
+                <a href="collections.html">Collections</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                    <span class="sr-only">Toggle dark / light mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero home-hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1920&q=80" 
+                 alt="Luxury fashion lifestyle">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <div class="hero-logo reveal"><img src="media/hero-logo.svg" alt="LUXE logo"/></div>
+            <h1 class="hero-headline reveal">Defining Luxury.<br>Defying Time.</h1>
+            <p class="hero-lead reveal">Masterful craftsmanship meets modern vision. Each piece tells a story of heritage reimagined for the contemporary collector.</p>
+            <a class="cta reveal" href="#gallery">View the Collection</a>
+        </div>
+    </section>
+
+    <main>
+        <section class="intro container reveal">
+            <div class="intro-grid">
+                <div class="intro-copy">
+                    <h2>About the Collection</h2>
+                    <p>From casual comfort to sharp formal pieces — explore versatile outfits that turn heads. We combine texture, color, and fit for looks that feel personal.</p>
+                    <a class="cta" href="#gallery">Explore the Collection</a>
+                </div>
+                <div class="intro-media">
+                    <img class="lazy" loading="lazy" src="https://images.pexels.com/photos/1148957/pexels-photo-1148957.jpeg" alt="Luxurious clothes display"/>
+                </div>
+            </div>
+        </section>
+
+        <!-- Find Your Style Feature Section -->
+        <section class="find-your-style reveal">
+            <div class="container">
+                <div class="style-feature-grid">
+                    <div class="style-feature-content">
+                        <h2 class="feature-title">Find Your Perfect Style</h2>
+                        <p class="feature-description">Discover clothing that matches your unique taste and personality. Take our style quiz and explore curated collections perfect for you.</p>
+                        <div class="feature-buttons">
+                            <a href="your-style.html" class="cta cta-primary">Take Style Quiz ✨</a>
+                            <a href="your-style.html#categories" class="cta cta-secondary">Browse Styles</a>
+                        </div>
+                    </div>
+                    <div class="style-feature-image">
+                        <img src="https://images.pexels.com/photos/994523/pexels-photo-994523.jpeg" alt="Style Categories" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories container reveal">
+            <h2>Shop by Category</h2>
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <img src="https://images.pexels.com/photos/2043590/pexels-photo-2043590.jpeg" alt="Women's Collection" loading="lazy">
+                    <div class="category-content">
+                        <h3>Women's Collection</h3>
+                        <p>Explore elegance</p>
+                    </div>
+                </a>
+                <a href="#" class="category-card">
+                    <img src="https://images.pexels.com/photos/1049317/pexels-photo-1049317.jpeg" alt="Men's Collection" loading="lazy">
+                    <div class="category-content">
+                        <h3>Men's Collection</h3>
+                        <p>Modern sophistication</p>
+                    </div>
+                </a>
+                <a href="#" class="category-card">
+                    <img src="https://images.pexels.com/photos/1374910/pexels-photo-1374910.jpeg" alt="Accessories" loading="lazy">
+                    <div class="category-content">
+                        <h3>Accessories</h3>
+                        <p>Complete your look</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="trending container reveal">
+            <h2>Trending Now</h2>
+            <div class="trending-grid">
+                <article class="trend-card">
+                    <img src="https://images.pexels.com/photos/2896853/pexels-photo-2896853.jpeg" alt="Summer Dresses" loading="lazy">
+                    <div class="trend-content">
+                        <h3>Summer Dresses</h3>
+                        <p>Light, airy, and perfect for the season</p>
+                    </div>
+                </article>
+                <article class="trend-card">
+                    <img src="https://images.pexels.com/photos/2872879/pexels-photo-2872879.jpeg" alt="Minimalist Accessories" loading="lazy">
+                    <div class="trend-content">
+                        <h3>Minimalist Accessories</h3>
+                        <p>Less is more with these essential pieces</p>
+                    </div>
+                </article>
+                <article class="trend-card">
+                    <img src="https://images.pexels.com/photos/1007018/pexels-photo-1007018.jpeg" alt="Casual Chic" loading="lazy">
+                    <div class="trend-content">
+                        <h3>Casual Chic</h3>
+                        <p>Effortlessly stylish everyday wear</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="seasonal-collections reveal">
+            <div class="container">
+                <h2>Seasonal Collections</h2>
+                <div class="season-nav">
+                    <button class="season-btn" data-season="spring">Spring</button>
+                    <button class="season-btn" data-season="summer">Summer</button>
+                    <button class="season-btn" data-season="fall">Fall</button>
+                    <button class="season-btn" data-season="winter">Winter</button>
+                </div>
+                <div class="collections">
+                    <div id="spring" class="collection">
+                        <div class="collection-grid">
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/1055691/pexels-photo-1055691.jpeg" alt="Spring Collection - Floral Dress" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Floral Dreams</h3>
+                                    <p>Light and breezy spring dresses with floral patterns</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/1485781/pexels-photo-1485781.jpeg" alt="Spring Collection - Pastel Suits" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Pastel Power</h3>
+                                    <p>Professional wear in spring-inspired colors</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/914668/pexels-photo-914668.jpeg" alt="Spring Collection - Light Jackets" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Spring Layers</h3>
+                                    <p>Versatile jackets for unpredictable weather</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div id="summer" class="collection">
+                        <div class="collection-grid">
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/1755385/pexels-photo-1755385.jpeg" alt="Summer Collection - Beach Wear" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Beach Paradise</h3>
+                                    <p>Stylish swimwear and beach accessories</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/1192609/pexels-photo-1192609.jpeg" alt="Summer Collection - Light Dresses" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Summer Breeze</h3>
+                                    <p>Light and airy dresses for hot days</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/1232459/pexels-photo-1232459.jpeg" alt="Summer Collection - Casual Wear" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Casual Cool</h3>
+                                    <p>Comfortable summer casuals for everyday wear</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div id="fall" class="collection">
+                        <div class="collection-grid">
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg" alt="Fall Collection - Cozy Sweaters" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Autumn Knits</h3>
+                                    <p>Cozy sweaters and cardigans for fall weather</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/2681751/pexels-photo-2681751.jpeg" alt="Fall Collection - Leather Jackets" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Urban Edge</h3>
+                                    <p>Statement leather pieces for the season</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/2896840/pexels-photo-2896840.jpeg" alt="Fall Collection - Boots" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Fall Footwear</h3>
+                                    <p>Stylish boots for autumn adventures</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div id="winter" class="collection">
+                        <div class="collection-grid">
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/2853909/pexels-photo-2853909.jpeg" alt="Winter Collection - Coats" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Winter Warmth</h3>
+                                    <p>Luxurious coats and outerwear</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/2923156/pexels-photo-2923156.jpeg" alt="Winter Collection - Accessories" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Winter Accessories</h3>
+                                    <p>Scarves, gloves, and winter essentials</p>
+                                </div>
+                            </article>
+                            <article class="collection-card">
+                                <img src="https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg" alt="Winter Collection - Formal Wear" loading="lazy">
+                                <div class="card-info">
+                                    <h3>Holiday Glamour</h3>
+                                    <p>Festive attire for special occasions</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery container">
+            <h2 class="section-title reveal">The Collection</h2>
+            <div class="grid" role="list">
+                <figure class="card featured reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=2400&h=3200&q=80" 
+                         alt="Woman in elegant black dress"/>
+                    <figcaption>
+                        <div class="card-title">Elegant Evening</div>
+                        <div class="card-subtitle">Timeless Black Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=2400&h=3200&q=80" 
+                         alt="Woman in beige summer dress"/>
+                    <figcaption>
+                        <div class="card-title">Summer Breeze</div>
+                        <div class="card-subtitle">Casual Resort Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=2400&h=3200&q=80" 
+                         alt="Man in tailored suit"/>
+                    <figcaption>
+                        <div class="card-title">Urban Professional</div>
+                        <div class="card-subtitle">Business Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=2400&h=3200&q=80" 
+                         alt="Woman in designer coat"/>
+                    <figcaption>
+                        <div class="card-title">Winter Fashion</div>
+                        <div class="card-subtitle">Seasonal Outerwear</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1545291730-faff8ca1d4b0?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1545291730-faff8ca1d4b0?w=2400&h=3200&q=80" 
+                         alt="Man in casual smart outfit"/>
+                    <figcaption>
+                        <div class="card-title">Weekend Style</div>
+                        <div class="card-subtitle">Casual Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?w=2400&h=3200&q=80" 
+                         alt="Woman in haute couture dress"/>
+                    <figcaption>
+                        <div class="card-title">Evening Glamour</div>
+                        <div class="card-subtitle">Couture Collection</div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lookbook special-lookbook reveal" id="special-lookbook">
+            <div class="lookbook-video-wrapper">
+                <div class="video-background">
+                    <video autoplay muted loop playsinline>
+                        <source src="https://static.videezy.com/system/resources/previews/000/042/133/original/MM20.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container">
+                <h2 class="lookbook-title">Limited Edition</h2>
+                <p class="lookbook-subtitle">Exclusive Collections & Designer Collaborations</p>
+                
+                <div class="lookbook-grid">
+                    <figure class="lookbook-card reveal">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&h=800&q=80" alt="Evening Collection - Noir Edition" />
+                        <figcaption>
+                            <h3>Noir Edition</h3>
+                            <p>Evening Collection</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="lookbook-card reveal">
+                        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1200&h=800&q=80" alt="Resort Collection - Summer Escape" />
+                        <figcaption>
+                            <h3>Summer Escape</h3>
+                            <p>Resort Collection</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="lookbook-card reveal">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&h=800&q=80" alt="Designer Collaboration - Artisan Series" />
+                        <figcaption>
+                            <h3>Artisan Series</h3>
+                            <p>Designer Collaboration</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="lookbook-card reveal">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&h=800&q=80" alt="Heritage Collection - Vintage Luxe" />
+                        <figcaption>
+                            <h3>Vintage Luxe</h3>
+                            <p>Heritage Collection</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="lookbook-card reveal">
+                        <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&h=800&q=80" alt="Limited Edition - Modern Classic" />
+                        <figcaption>
+                            <h3>Modern Classic</h3>
+                            <p>Limited Edition</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="lookbook-card reveal">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=800&q=80" alt="Capsule Collection - Urban Edge" />
+                        <figcaption>
+                            <h3>Urban Edge</h3>
+                            <p>Capsule Collection</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox markup (hidden by default) -->
+        <div id="lightbox" class="lightbox" aria-hidden="true">
+            <button class="lightbox-close" aria-label="Close (Esc)">✕</button>
+            <div class="lightbox-inner">
+                <img src="" alt="Open image"/>
+            </div>
+        </div>
+    
+        <section class="newsletter reveal">
+            <div class="container">
+                <h2 class="newsletter-title">Join Our Inner Circle</h2>
+                <p class="newsletter-lead">Be the first to receive exclusive updates, private sale invitations, and style inspiration.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="subscribe-btn">Subscribe</button>
+                    </div>
+                    <p class="form-note">By subscribing, you agree to our Privacy Policy and consent to receive updates from us.</p>
+                </form>
+            </div>
+        </section>
+
+        <section class="social-proof reveal">
+            <div class="container">
+                <h2 class="social-proof-title">As Featured In</h2>
+                <div class="press-logos">
+                    <img src="https://images.unsplash.com/photo-1523995462485-3d171b5c8fa9?w=300&h=100&q=80&fit=crop" alt="Vogue Magazine" />
+                    <img src="https://images.unsplash.com/photo-1523995462485-3d171b5c8fa9?w=300&h=100&q=80&fit=crop" alt="Elle Magazine" />
+                    <img src="https://images.unsplash.com/photo-1523995462485-3d171b5c8fa9?w=300&h=100&q=80&fit=crop" alt="Harper's Bazaar" />
+                </div>
+
+                <div class="testimonials">
+                    <blockquote class="testimonial">
+                        <p>"The attention to detail and quality of craftsmanship is unparalleled. Each piece feels like it was made just for me."</p>
+                        <cite>
+                            <span class="name">Sarah Mitchell</span>
+                            <span class="title">Fashion Editor, Style Magazine</span>
+                        </cite>
+                    </blockquote>
+
+                    <blockquote class="testimonial">
+                        <p>"LUXE has redefined luxury fashion with their commitment to timeless design and sustainable practices."</p>
+                        <cite>
+                            <span class="name">James Anderson</span>
+                            <span class="title">Creative Director, Design House</span>
+                        </cite>
+                    </blockquote>
+
+                    <blockquote class="testimonial">
+                        <p>"Their seasonal collections consistently push boundaries while maintaining elegance and wearability."</p>
+                        <cite>
+                            <span class="name">Emma Thompson</span>
+                            <span class="title">Fashion Influencer</span>
+                        </cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="lookbook reveal">
+            <div class="lookbook-video-wrapper">
+                <div class="video-container">
+                    <video class="lookbook-video active" autoplay muted loop playsinline data-season="autumn">
+                        <source src="https://player.vimeo.com/external/498500403.hd.mp4?s=c5df2e6571c81b356ef093114eb8f47881558add&profile_id=174" type="video/mp4">
+                    </video>
+                    <video class="lookbook-video" autoplay muted loop playsinline data-season="winter">
+                        <source src="https://player.vimeo.com/external/403755830.hd.mp4?s=f288602c7944f8a79f532c21d7f338f664841b17&profile_id=174" type="video/mp4">
+                    </video>
+                    <video class="lookbook-video" autoplay muted loop playsinline data-season="spring">
+                        <source src="https://player.vimeo.com/external/427616030.hd.mp4?s=7c58c4b305b72be6468e55acd56c24bf0eec5fa0&profile_id=174" type="video/mp4">
+                    </video>
+                    <video class="lookbook-video" autoplay muted loop playsinline data-season="summer">
+                        <source src="https://player.vimeo.com/external/429728786.hd.mp4?s=1c9400be0a6f4c937c939c0777c3c0f822900644&profile_id=174" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-overlay"></div>
+            </div>
+            <div class="container">
+                <h2 class="lookbook-title">The Lookbook</h2>
+                <p class="lookbook-subtitle">Curated Collections & Seasonal Inspirations</p>
+                
+                <div class="lookbook-nav">
+                    <button class="lookbook-prev" aria-label="Previous collection">←</button>
+                    <div class="lookbook-seasons">
+                        <button class="season-btn active" data-season="autumn">Autumn</button>
+                        <button class="season-btn" data-season="winter">Winter</button>
+                        <button class="season-btn" data-season="spring">Spring</button>
+                        <button class="season-btn" data-season="summer">Summer</button>
+                    </div>
+                    <button class="lookbook-next" aria-label="Next collection">→</button>
+                </div>
+
+                <div class="lookbook-carousel" id="main-lookbook">
+                    <div class="lookbook-track">
+                        <figure class="lookbook-slide" data-season="autumn">
+                            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&h=800&q=80" alt="Autumn Collection - Urban Sophisticate" />
+                            <figcaption>
+                                <h3>Urban Sophisticate</h3>
+                                <p>Autumn Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="autumn">
+                            <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?w=1200&h=800&q=80" alt="Autumn Collection - Evening Elegance" />
+                            <figcaption>
+                                <h3>Evening Elegance</h3>
+                                <p>Autumn Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="autumn">
+                            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200&h=800&q=80" alt="Autumn Collection - Urban Style" />
+                            <figcaption>
+                                <h3>Urban Style</h3>
+                                <p>Autumn Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="winter">
+                            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1200&h=800&q=80" alt="Winter Collection - Nordic Minimalism" />
+                            <figcaption>
+                                <h3>Nordic Minimalism</h3>
+                                <p>Winter Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="winter">
+                            <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&h=800&q=80" alt="Winter Collection - Classic Cuts" />
+                            <figcaption>
+                                <h3>Classic Cuts</h3>
+                                <p>Winter Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="winter">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1200&h=800&q=80" alt="Winter Collection - Cozy Sophistication" />
+                            <figcaption>
+                                <h3>Cozy Sophistication</h3>
+                                <p>Winter Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="spring">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=800&q=80" alt="Spring Collection - Pastel Dreams" />
+                            <figcaption>
+                                <h3>Pastel Dreams</h3>
+                                <p>Spring Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="spring">
+                            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&h=800&q=80" alt="Spring Collection - Fresh Florals" />
+                            <figcaption>
+                                <h3>Fresh Florals</h3>
+                                <p>Spring Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="spring">
+                            <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=1200&h=800&q=80" alt="Spring Collection - Light Layers" />
+                            <figcaption>
+                                <h3>Light Layers</h3>
+                                <p>Spring Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="summer">
+                            <img src="https://images.unsplash.com/photo-1523359346063-d388c5ee6837?w=1200&h=800&q=80" alt="Summer Collection - Mediterranean Breeze" />
+                            <figcaption>
+                                <h3>Mediterranean Breeze</h3>
+                                <p>Summer Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="summer">
+                            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1200&h=800&q=80" alt="Summer Collection - Resort Wear" />
+                            <figcaption>
+                                <h3>Resort Wear</h3>
+                                <p>Summer Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="summer">
+                            <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=1200&h=800&q=80" alt="Summer Collection - Beach Luxe" />
+                            <figcaption>
+                                <h3>Beach Luxe</h3>
+                                <p>Summer Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="winter">
+                            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=1200&h=800&q=80" alt="Winter Collection - Nordic Minimalism" />
+                            <figcaption>
+                                <h3>Nordic Minimalism</h3>
+                                <p>Winter Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="spring">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=800&q=80" alt="Spring Collection - Pastel Dreams" />
+                            <figcaption>
+                                <h3>Pastel Dreams</h3>
+                                <p>Spring Collection</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="lookbook-slide" data-season="summer">
+                            <img src="https://images.unsplash.com/photo-1523359346063-d388c5ee6837?w=1200&h=800&q=80" alt="Summer Collection - Mediterranean Breeze" />
+                            <figcaption>
+                                <h3>Mediterranean Breeze</h3>
+                                <p>Summer Collection</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer container reveal">
+        <p>Made with an eye for style — Find your fit.</p>
+    </footer>
+
+    <!-- Enhanced Size Guide Modal -->
+    <div id="size-guide" class="modal" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title">Your Perfect Fit Guide</h2>
+                <p class="modal-subtitle">Find your ideal size with our comprehensive measurement guide</p>
+                <button class="modal-close" aria-label="Close size guide">✕</button>
+            </div>
+            <div class="modal-content">
+                <div class="size-guide-nav">
+                    <button class="size-guide-tab active" data-tab="women">Women</button>
+                    <button class="size-guide-tab" data-tab="men">Men</button>
+                    <button class="size-guide-tab" data-tab="how-to-measure">How to Measure</button>
+                </div>
+
+                <!-- Women's Size Guide -->
+                <div class="size-guide-content active" data-content="women">
+                    <div class="size-table-container">
+                        <table class="size-table">
+                            <thead>
+                                <tr>
+                                    <th>Size</th>
+                                    <th>US</th>
+                                    <th>UK</th>
+                                    <th>EU</th>
+                                    <th>Bust (in)</th>
+                                    <th>Waist (in)</th>
+                                    <th>Hips (in)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>XS</td>
+                                    <td>0-2</td>
+                                    <td>4-6</td>
+                                    <td>32-34</td>
+                                    <td>32-33</td>
+                                    <td>24-25</td>
+                                    <td>34-35</td>
+                                </tr>
+                                <tr>
+                                    <td>S</td>
+                                    <td>4-6</td>
+                                    <td>8-10</td>
+                                    <td>36-38</td>
+                                    <td>34-35</td>
+                                    <td>26-27</td>
+                                    <td>36-37</td>
+                                </tr>
+                                    <td>36</td>
+                                    <td>33-34</td>
+                                    <td>25-26</td>
+                                    <td>35-36</td>
+                                </tr>
+                                <tr>
+                                    <td>6</td>
+                                    <td>10</td>
+                                    <td>38</td>
+                                    <td>34-35</td>
+                                    <td>26-27</td>
+                                    <td>36-37</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="tab-content" data-tab="men">
+                        <table class="size-table">
+                            <thead>
+                                <tr>
+                                    <th>US Size</th>
+                                    <th>UK Size</th>
+                                    <th>EU Size</th>
+                                    <th>Chest (in)</th>
+                                    <th>Waist (in)</th>
+                                    <th>Hip (in)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>36</td>
+                                    <td>36</td>
+                                    <td>46</td>
+                                    <td>36</td>
+                                    <td>30</td>
+                                    <td>37</td>
+                                </tr>
+                                <tr>
+                                    <td>38</td>
+                                    <td>38</td>
+                                    <td>48</td>
+                                    <td>38</td>
+                                    <td>32</td>
+                                    <td>39</td>
+                                </tr>
+                                <tr>
+                                    <td>40</td>
+                                    <td>40</td>
+                                    <td>50</td>
+                                    <td>40</td>
+                                    <td>34</td>
+                                    <td>41</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="measurement-guide">
+                    <h3>How to Measure</h3>
+                    <div class="measurement-tips">
+                        <div class="tip">
+                            <h4>Bust/Chest</h4>
+                            <p>Measure around the fullest part of your bust/chest, keeping the tape parallel to the floor.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>Waist</h4>
+                            <p>Measure around your natural waistline, keeping the tape comfortably loose.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>Hip</h4>
+                            <p>Measure around the fullest part of your hips, approximately 8" below your waist.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="practice.js"></script>
+    <script src="enhanced.js"></script>
+</body>
+</html>

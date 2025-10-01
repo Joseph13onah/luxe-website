@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUXE — Women's Collection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="practice.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav container">
+            <div class="brand center">
+                <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                    <span class="sr-only">Open menu</span>
+                    ☰
+                </button>
+                <div class="logo">LUXE</div>
+                <div class="site-slogan">Crafted. Curated. Coveted.</div>
+            </div>
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+                <a href="practice.html">Home</a>
+                <a href="women.html" aria-current="page">Women</a>
+                <a href="men.html">Men</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                    <span class="sr-only">Toggle dark / light mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero womens-hero">
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&q=80" 
+                     alt="Elegant woman in luxury fashion">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <h1 class="hero-headline reveal">Women's Collection</h1>
+                <p class="hero-lead reveal">Discover timeless elegance and contemporary flair in our curated selection of women's fashion.</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery container">
+            <h2 class="section-title reveal">Featured Pieces</h2>
+            <div class="grid" role="list">
+                <figure class="card featured reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=2400&h=3200&q=80" 
+                         alt="Woman in elegant evening gown"/>
+                    <figcaption>
+                        <div class="card-title">Evening Elegance</div>
+                        <div class="card-subtitle">Signature Gowns</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=2400&h=3200&q=80" 
+                         alt="Woman in chic business attire"/>
+                    <figcaption>
+                        <div class="card-title">Power Suits</div>
+                        <div class="card-subtitle">Professional Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1554412933-514a83d2f3c8?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1554412933-514a83d2f3c8?w=2400&h=3200&q=80" 
+                         alt="Woman in casual chic outfit"/>
+                    <figcaption>
+                        <div class="card-title">Weekend Luxe</div>
+                        <div class="card-subtitle">Casual Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1538331269258-6c97a6bdeae0?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1538331269258-6c97a6bdeae0?w=2400&h=3200&q=80" 
+                         alt="Woman in designer coat"/>
+                    <figcaption>
+                        <div class="card-title">Winter Tales</div>
+                        <div class="card-subtitle">Outerwear Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1475180098004-ca77a66827be?w=2400&h=3200&q=80" 
+                         alt="Woman in summer dress"/>
+                    <figcaption>
+                        <div class="card-title">Summer Dreams</div>
+                        <div class="card-subtitle">Resort Collection</div>
+                    </figcaption>
+                </figure>
+
+                <figure class="card reveal" role="listitem">
+                    <img class="lazy" loading="lazy" 
+                         src="https://images.unsplash.com/photo-1576185055363-6d7c88000919?w=1200&h=1600&q=80&fm=jpg&fit=crop"
+                         data-full="https://images.unsplash.com/photo-1576185055363-6d7c88000919?w=2400&h=3200&q=80" 
+                         alt="Woman in evening wear"/>
+                    <figcaption>
+                        <div class="card-title">Night Out</div>
+                        <div class="card-subtitle">Evening Collection</div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="categories reveal">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="category-grid">
+                    <a href="#dresses" class="category-card">
+                        <img src="https://images.pexels.com/photos/1755428/pexels-photo-1755428.jpeg" alt="Designer Dresses" loading="lazy">
+                        <div class="category-overlay">
+                            <h3>Dresses</h3>
+                            <p>From casual to couture</p>
+                        </div>
+                    </a>
+                    <a href="#accessories" class="category-card">
+                        <img src="https://images.pexels.com/photos/1687719/pexels-photo-1687719.jpeg" alt="Luxury Accessories" loading="lazy">
+                        <div class="category-overlay">
+                            <h3>Accessories</h3>
+                            <p>Complete your look</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-collection reveal">
+            <div class="container">
+                <h2 class="section-title">New Arrivals</h2>
+                <div class="collection-grid">
+                    <article class="collection-card">
+                        <img src="https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg" alt="Summer Dresses" loading="lazy">
+                        <div class="card-info">
+                            <h3>Summer Collection</h3>
+                            <p>Light and airy pieces for warm days</p>
+                        </div>
+                    </article>
+                    <article class="collection-card">
+                        <img src="https://images.pexels.com/photos/1721558/pexels-photo-1721558.jpeg" alt="Evening Wear" loading="lazy">
+                        <div class="card-info">
+                            <h3>Evening Elegance</h3>
+                            <p>Statement pieces for special occasions</p>
+                        </div>
+                    </article>
+                    <article class="collection-card">
+                        <img src="https://images.pexels.com/photos/1852382/pexels-photo-1852382.jpeg" alt="Business Attire" loading="lazy">
+                        <div class="card-info">
+                            <h3>Work Edit</h3>
+                            <p>Professional wear with a modern twist</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="style-tips reveal">
+            <div class="container">
+                <h2 class="section-title">Style Guide</h2>
+                <div class="tips-grid">
+                    <article class="tip-card">
+                        <img src="https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg" alt="Capsule Wardrobe Tips" loading="lazy">
+                        <div class="tip-content">
+                            <h3>Capsule Wardrobe</h3>
+                            <p>Build a versatile wardrobe with our essential pieces guide.</p>
+                        </div>
+                    </article>
+                    <article class="tip-card">
+                        <img src="https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg" alt="Accessorizing Guide" loading="lazy">
+                        <div class="tip-content">
+                            <h3>Accessorizing Guide</h3>
+                            <p>Learn how to elevate any outfit with the right accessories.</p>
+                        </div>
+                    </article>
+                    <article class="tip-card">
+                        <img src="https://images.pexels.com/photos/1375736/pexels-photo-1375736.jpeg" alt="Color Coordination" loading="lazy">
+                        <div class="tip-content">
+                            <h3>Color Coordination</h3>
+                            <p>Master the art of combining colors for stunning outfits.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox markup (hidden by default) -->
+        <div id="lightbox" class="lightbox" aria-hidden="true">
+            <button class="lightbox-close" aria-label="Close (Esc)">✕</button>
+            <div class="lightbox-inner">
+                <img src="" alt="Open image"/>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer container reveal">
+        <p>Made with an eye for style — Find your fit.</p>
+    </footer>
+
+    <script src="practice.js"></script>
+</body>
+</html>

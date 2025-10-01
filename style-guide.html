@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Guide | Your Style</title>
+    <link rel="stylesheet" href="practice.css">
+    <link rel="stylesheet" href="style-guide.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="practice.html">
+                    <img src="media/hero-logo.svg" alt="Your Style Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="practice.html">Home</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="style-guide.html" class="active">Style Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="style-guide-container">
+        <section class="style-guide-hero" data-aos="fade-up">
+            <h1>Personal Style Guide</h1>
+            <p>Discover your unique style and learn how to express yourself through fashion</p>
+        </section>
+
+        <section class="style-quiz" data-aos="fade-up">
+            <h2>Find Your Style Personality</h2>
+            <div class="quiz-container">
+                <div id="quiz-progress"></div>
+                <div id="quiz-question"></div>
+                <div id="quiz-options"></div>
+            </div>
+        </section>
+
+        <section class="style-tips" data-aos="fade-up">
+            <h2>Essential Style Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Color Coordination</h3>
+                    <div class="color-palette">
+                        <div class="color-swatch" style="background-color: #1a1a1a"></div>
+                        <div class="color-swatch" style="background-color: #4a4a4a"></div>
+                        <div class="color-swatch" style="background-color: #7a7a7a"></div>
+                    </div>
+                    <p>Learn to combine colors effectively for a cohesive look</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Proportion & Fit</h3>
+                    <img src="media/proportion-guide.svg" alt="Proportion Guide" class="tip-image">
+                    <p>Understanding the right proportions for your body type</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Accessorizing</h3>
+                    <img src="media/accessories-guide.svg" alt="Accessories Guide" class="tip-image">
+                    <p>Master the art of accessorizing to elevate any outfit</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="style-wardrobe" data-aos="fade-up">
+            <h2>Wardrobe Essentials</h2>
+            <div class="wardrobe-builder">
+                <div class="wardrobe-categories">
+                    <button class="category-btn active" data-category="basics">Basics</button>
+                    <button class="category-btn" data-category="workwear">Workwear</button>
+                    <button class="category-btn" data-category="casual">Casual</button>
+                    <button class="category-btn" data-category="formal">Formal</button>
+                </div>
+                <div class="wardrobe-items" id="wardrobeItems">
+                    <!-- Items will be loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <section class="style-personalization" data-aos="fade-up">
+            <h2>Personalize Your Style</h2>
+            <div class="personalization-tools">
+                <div class="tool-card">
+                    <h3>Body Shape Calculator</h3>
+                    <div class="calculator-form">
+                        <!-- Body shape calculator will be implemented in JS -->
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <h3>Style Mood Board</h3>
+                    <div class="mood-board" id="moodBoard">
+                        <!-- Mood board will be implemented in JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Your Style - Where fashion meets personality</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="practice.html">Home</a></li>
+                    <li><a href="style-guide.html">Style Guide</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Your Style. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="style-guide.js"></script>
+</body>
+</html>

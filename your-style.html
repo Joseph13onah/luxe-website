@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUXE — Your Style</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="practice.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav container">
+            <div class="brand center">
+                <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                    <span class="sr-only">Open menu</span>
+                    ☰
+                </button>
+                <div class="logo">LUXE</div>
+                <div class="site-slogan">Crafted. Curated. Coveted.</div>
+            </div>
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+                <a href="practice.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="your-style.html" aria-current="page">Your Style</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                    <span class="sr-only">Toggle dark / light mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero style-hero parallax-hero">
+            <div class="hero-slider">
+                <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/2681751/pexels-photo-2681751.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+            </div>
+            <div class="hero-content container reveal-fade">
+                <h1 class="hero-headline reveal-slide-up">Curate Your Identity</h1>
+                <p class="hero-lead reveal-slide-up">Where luxury meets personal expression. Discover your signature style.</p>
+                <div class="hero-cta reveal-slide-up">
+                    <a href="#style-quiz" class="cta-primary">Find Your Style</a>
+                    <a href="#lookbook" class="cta-secondary">View Lookbook</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Luxury Lookbook Section -->
+        <section id="lookbook" class="lookbook-section">
+            <div class="container">
+                <h2 class="section-title reveal-slide-up">Luxury Lookbook</h2>
+                <div class="lookbook-grid">
+                    <div class="lookbook-item reveal-fade">
+                        <img src="https://images.pexels.com/photos/1755428/pexels-photo-1755428.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Elegant Evening Wear">
+                        <div class="lookbook-caption">
+                            <h3>Evening Elegance</h3>
+                            <p>Timeless sophistication for memorable nights</p>
+                        </div>
+                    </div>
+                    <div class="lookbook-item reveal-fade">
+                        <img src="https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Contemporary Casual">
+                        <div class="lookbook-caption">
+                            <h3>Modern Minimalism</h3>
+                            <p>Clean lines meet contemporary comfort</p>
+                        </div>
+                    </div>
+                    <div class="lookbook-item reveal-fade">
+                        <img src="https://images.pexels.com/photos/2896840/pexels-photo-2896840.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Urban Style">
+                        <div class="lookbook-caption">
+                            <h3>Urban Edge</h3>
+                            <p>Bold statements for the city dweller</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Style Quiz Section -->
+        <section id="style-quiz" class="style-quiz-section reveal">
+            <div class="container">
+                <h2 class="section-title reveal-slide-up">Discover Your Signature Style</h2>
+                <div class="quiz-container reveal-fade">
+                    <div class="quiz-intro">
+                        <p class="quiz-description">Let our style experts guide you through a personalized journey of fashion discovery.</p>
+                    </div>
+                    <div class="style-preferences">
+                        <div class="preference-grid">
+                            <div class="preference-card" data-style="minimal">
+                                <img src="https://images.pexels.com/photos/2466756/pexels-photo-2466756.jpeg" alt="Minimal Style">
+                                <div class="preference-content">
+                                    <h3>Minimal</h3>
+                                    <p>Clean lines and understated elegance</p>
+                                </div>
+                            </div>
+                            <div class="preference-card" data-style="classic">
+                                <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg" alt="Classic Style">
+                                <div class="preference-content">
+                                    <h3>Classic</h3>
+                                    <p>Timeless sophistication</p>
+                                </div>
+                            </div>
+                            <div class="preference-card" data-style="bohemian">
+                                <img src="https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg" alt="Bohemian Style">
+                                <div class="preference-content">
+                                    <h3>Bohemian</h3>
+                                    <p>Free-spirited and artistic</p>
+                                </div>
+                            </div>
+                            <div class="preference-card" data-style="streetwear">
+                                <img src="https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg" alt="Streetwear Style">
+                                <div class="preference-content">
+                                    <h3>Streetwear</h3>
+                                    <p>Urban edge and bold statements</p>
+                                </div>
+                            </div>
+                            <div class="preference-card" data-style="elegant">
+                                <img src="https://images.pexels.com/photos/1755385/pexels-photo-1755385.jpeg" alt="Elegant Style">
+                                <div class="preference-content">
+                                    <h3>Elegant</h3>
+                                    <p>Refined luxury and grace</p>
+                                </div>
+                            </div>
+                            <div class="preference-card" data-style="casual">
+                                <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg" alt="Casual Style">
+                                <div class="preference-content">
+                                    <h3>Casual</h3>
+                                    <p>Effortless comfort and style</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimal Style Section -->
+        <section id="minimal" class="style-section reveal">
+            <div class="container">
+                <h2 class="section-title">Minimal Style</h2>
+                <div class="style-grid">
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/2466756/pexels-photo-2466756.jpeg" alt="Minimal Blazer Outfit" loading="lazy">
+                        <div class="card-info">
+                            <h3>Clean Lines</h3>
+                            <p>Structured blazer with straight-cut trousers</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/2584269/pexels-photo-2584269.jpeg" alt="Minimal Dress" loading="lazy">
+                        <div class="card-info">
+                            <h3>Simple Elegance</h3>
+                            <p>Timeless black dress with clean silhouette</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg" alt="Minimal Sweater" loading="lazy">
+                        <div class="card-info">
+                            <h3>Essential Knitwear</h3>
+                            <p>Quality basics in neutral tones</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Classic Style Section -->
+        <section id="classic" class="style-section reveal">
+            <div class="container">
+                <h2 class="section-title">Classic Style</h2>
+                <div class="style-grid">
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg" alt="Classic Suit" loading="lazy">
+                        <div class="card-info">
+                            <h3>Timeless Tailoring</h3>
+                            <p>Perfect-fit suit in navy blue</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1755428/pexels-photo-1755428.jpeg" alt="Classic Dress" loading="lazy">
+                        <div class="card-info">
+                            <h3>Little Black Dress</h3>
+                            <p>The ultimate wardrobe staple</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1342609/pexels-photo-1342609.jpeg" alt="Classic Coat" loading="lazy">
+                        <div class="card-info">
+                            <h3>Trench Coat</h3>
+                            <p>Iconic outerwear piece</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bohemian Style Section -->
+        <section id="bohemian" class="style-section reveal">
+            <div class="container">
+                <h2 class="section-title">Bohemian Style</h2>
+                <div class="style-grid">
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg" alt="Boho Dress" loading="lazy">
+                        <div class="card-info">
+                            <h3>Free Spirit</h3>
+                            <p>Flowing maxi dress with prints</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1721558/pexels-photo-1721558.jpeg" alt="Boho Accessories" loading="lazy">
+                        <div class="card-info">
+                            <h3>Layered Look</h3>
+                            <p>Mixed textures and patterns</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1852382/pexels-photo-1852382.jpeg" alt="Boho Ensemble" loading="lazy">
+                        <div class="card-info">
+                            <h3>Eclectic Mix</h3>
+                            <p>Artisanal pieces and natural fabrics</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Streetwear Style Section -->
+        <section id="streetwear" class="style-section reveal">
+            <div class="container">
+                <h2 class="section-title">Streetwear Style</h2>
+                <div class="style-grid">
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg" alt="Urban Streetwear" loading="lazy">
+                        <div class="card-info">
+                            <h3>Urban Edge</h3>
+                            <p>Statement outerwear and bold accessories</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/2896840/pexels-photo-2896840.jpeg" alt="Street Style" loading="lazy">
+                        <div class="card-info">
+                            <h3>City Cool</h3>
+                            <p>Contemporary casual with attitude</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/2681751/pexels-photo-2681751.jpeg" alt="Street Fashion" loading="lazy">
+                        <div class="card-info">
+                            <h3>Modern Mix</h3>
+                            <p>Blend of comfort and style</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elegant Style Section -->
+        <section id="elegant" class="style-section reveal">
+            <div class="container">
+                <h2 class="section-title">Elegant Style</h2>
+                <div class="style-grid">
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1755385/pexels-photo-1755385.jpeg" alt="Evening Gown" loading="lazy">
+                        <div class="card-info">
+                            <h3>Evening Glamour</h3>
+                            <p>Sophisticated gowns for special occasions</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1192609/pexels-photo-1192609.jpeg" alt="Refined Casual" loading="lazy">
+                        <div class="card-info">
+                            <h3>Polished Look</h3>
+                            <p>Elevated everyday wear</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1232459/pexels-photo-1232459.jpeg" alt="Luxury Accessories" loading="lazy">
+                        <div class="card-info">
+                            <h3>Fine Details</h3>
+                            <p>Luxury accessories and finishing touches</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Casual Style Section -->
+        <section id="casual" class="style-section reveal">
+            <div class="container">
+                <h2 class="section-title">Casual Style</h2>
+                <div class="style-grid">
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg" alt="Weekend Casual" loading="lazy">
+                        <div class="card-info">
+                            <h3>Weekend Ready</h3>
+                            <p>Comfortable and stylish everyday pieces</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1187954/pexels-photo-1187954.jpeg" alt="Smart Casual" loading="lazy">
+                        <div class="card-info">
+                            <h3>Effortless Style</h3>
+                            <p>Relaxed yet put-together looks</p>
+                        </div>
+                    </article>
+                    <article class="style-card">
+                        <img src="https://images.pexels.com/photos/1192601/pexels-photo-1192601.jpeg" alt="Casual Chic" loading="lazy">
+                        <div class="card-info">
+                            <h3>Everyday Chic</h3>
+                            <p>Simple pieces with a stylish twist</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer container reveal">
+        <p>Made with an eye for style — Find your fit.</p>
+    </footer>
+
+    <script src="practice.js"></script>
+</body>
+</html>

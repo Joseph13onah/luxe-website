@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Your Style</title>
+    <link rel="stylesheet" href="practice.css">
+</head>
+<body>
+    <!-- Region Selector Modal -->
+    <div id="region-selector" class="region-modal" aria-hidden="true">
+        <div class="region-modal-container">
+            <div class="region-modal-header">
+                <h2 class="region-modal-title">Select Your Region</h2>
+                <p class="region-modal-subtitle">Choose your location to see relevant content and shipping options</p>
+            </div>
+            <div class="region-options">
+                <div class="region-group">
+                    <h3 class="region-group-title">Domestic</h3>
+                    <div class="region-buttons">
+                        <button class="region-btn" data-region="northeast">
+                            <span class="icon">🌇</span>
+                            Northeast
+                        </button>
+                        <button class="region-btn" data-region="midwest">
+                            <span class="icon">🌾</span>
+                            Midwest
+                        </button>
+                        <button class="region-btn" data-region="south">
+                            <span class="icon">🌞</span>
+                            South
+                        </button>
+                        <button class="region-btn" data-region="west">
+                            <span class="icon">🏔️</span>
+                            West
+                        </button>
+                    </div>
+                </div>
+                <div class="region-group">
+                    <h3 class="region-group-title">International</h3>
+                    <div class="region-buttons">
+                        <button class="region-btn" data-region="europe">
+                            <span class="icon">🇪🇺</span>
+                            Europe
+                        </button>
+                        <button class="region-btn" data-region="asia">
+                            <span class="icon">🌏</span>
+                            Asia
+                        </button>
+                        <button class="region-btn" data-region="americas">
+                            <span class="icon">🌎</span>
+                            Americas
+                        </button>
+                        <button class="region-btn" data-region="oceania">
+                            <span class="icon">🌺</span>
+                            Oceania
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Page -->
+    <main class="container">
+        <section class="gallery-container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="casual">Casual</button>
+                <button class="filter-btn" data-filter="formal">Formal</button>
+                <button class="filter-btn" data-filter="streetwear">Streetwear</button>
+                <button class="filter-btn" data-filter="vintage">Vintage</button>
+                <button class="filter-btn" data-filter="athletic">Athletic</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery items will be dynamically loaded here -->
+            </div>
+
+            <div class="gallery-load-more">
+                <button class="load-more-btn">Load More</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="practice.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUXE — Fashion Blog & Style Stories</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;500;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="practice.css">
+    <link rel="stylesheet" href="premium-styles.css">
+    <link rel="stylesheet" href="blog-styles.css">
+</head>
+<body class="loading">
+    <header class="site-header">
+        <div class="nav container">
+            <div class="brand center">
+                <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                    <span class="sr-only">Open menu</span>
+                    ☰
+                </button>
+                <div class="logo">LUXE</div>
+                <div class="site-slogan">Stories in Style</div>
+            </div>
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+                <a href="practice.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="your-style.html">Your Style</a>
+                <a href="blog.html" aria-current="page">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Featured Post Hero -->
+        <section class="blog-hero parallax-section">
+            <div class="featured-post" data-aos="fade-up">
+                <div class="featured-image">
+                    <img src="https://images.pexels.com/photos/2466756/pexels-photo-2466756.jpeg" alt="Sustainable Fashion">
+                </div>
+                <div class="featured-content">
+                    <div class="post-category">Featured Story</div>
+                    <h1>The Future of Sustainable Fashion</h1>
+                    <p>Explore how the fashion industry is evolving to meet the demands of conscious consumers.</p>
+                    <a href="#" class="btn-primary">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Posts Grid -->
+        <section class="latest-posts">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Latest Stories</h2>
+                
+                <div class="posts-filter" data-aos="fade-up">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="trends">Trends</button>
+                    <button class="filter-btn" data-category="style-tips">Style Tips</button>
+                    <button class="filter-btn" data-category="interviews">Interviews</button>
+                    <button class="filter-btn" data-category="sustainability">Sustainability</button>
+                </div>
+
+                <div class="posts-grid">
+                    <!-- Post 1 -->
+                    <article class="post-card" data-aos="fade-up" data-category="trends">
+                        <div class="post-image">
+                            <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg" alt="Autumn Trends">
+                            <div class="post-category">Trends</div>
+                        </div>
+                        <div class="post-content">
+                            <h3>Autumn/Winter Trends 2025</h3>
+                            <p>Discover the key pieces and colors that will define the upcoming season.</p>
+                            <div class="post-meta">
+                                <span class="date">Sept 28, 2025</span>
+                                <span class="read-time">5 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Post 2 -->
+                    <article class="post-card" data-aos="fade-up" data-category="style-tips">
+                        <div class="post-image">
+                            <img src="https://images.pexels.com/photos/1755428/pexels-photo-1755428.jpeg" alt="Capsule Wardrobe">
+                            <div class="post-category">Style Tips</div>
+                        </div>
+                        <div class="post-content">
+                            <h3>Building Your Perfect Capsule Wardrobe</h3>
+                            <p>Learn how to create a versatile wardrobe with just 30 essential pieces.</p>
+                            <div class="post-meta">
+                                <span class="date">Sept 25, 2025</span>
+                                <span class="read-time">8 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Post 3 -->
+                    <article class="post-card" data-aos="fade-up" data-category="interviews">
+                        <div class="post-image">
+                            <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg" alt="Designer Interview">
+                            <div class="post-category">Interviews</div>
+                        </div>
+                        <div class="post-content">
+                            <h3>In Conversation With: Marie Laurent</h3>
+                            <p>An exclusive interview with the rising star of sustainable luxury fashion.</p>
+                            <div class="post-meta">
+                                <span class="date">Sept 22, 2025</span>
+                                <span class="read-time">12 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Post 4 -->
+                    <article class="post-card" data-aos="fade-up" data-category="sustainability">
+                        <div class="post-image">
+                            <img src="https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg" alt="Sustainable Materials">
+                            <div class="post-category">Sustainability</div>
+                        </div>
+                        <div class="post-content">
+                            <h3>The Rise of Eco-Friendly Fabrics</h3>
+                            <p>Exploring innovative materials that are shaping the future of fashion.</p>
+                            <div class="post-meta">
+                                <span class="date">Sept 20, 2025</span>
+                                <span class="read-time">6 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="load-more" data-aos="fade-up">
+                    <button class="btn-secondary">Load More Stories</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-content" data-aos="fade-up">
+                    <h2>Stay in Style</h2>
+                    <p>Subscribe to our newsletter for weekly style updates, exclusive content, and special offers.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit" class="btn-primary">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>LUXE — Where Style Lives</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="enhanced.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>
